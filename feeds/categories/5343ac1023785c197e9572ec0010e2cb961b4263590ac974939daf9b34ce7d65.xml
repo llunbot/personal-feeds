@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:12e071ac-0809-57f9-b228-ada53f88e607</id>
   <title>Cycling — Feeds</title>
-  <updated>2026-12-05T15:00:06.000Z</updated>
+  <updated>2026-12-05T17:18:29.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,6 +11,25 @@
   <link rel="alternate" type="text/html" href="https://feeds.llun.dev/"/>
   <subtitle>Distinct stored items belonging to Cycling</subtitle>
   <icon>https://feeds.llun.dev/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:5782aca4-7bc7-5b85-8e37-7ac752b68bab</id>
+    <title>‘Riders Need to Feel the Pressure’: UCI Chief Says Cycling Is Far Cleaner; MPCC Issues Word of Caution</title>
+    <updated>2026-12-05T17:18:29.000Z</updated>
+    <author>
+      <name>sstokes</name>
+    </author>
+    <published>2026-12-05T17:18:29.000Z</published>
+    <link rel="alternate" href="https://velo.outsideonline.com/road/road-racing/uci-chief-says-cycling-far-cleaner/"/>
+    <category term="Cycling"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://feeds.llun.dev/media/544e3ca84e894d1d9de377ff1050309f29fa4ed43f6911847338db1ed4971d30.jpg" alt="‘Riders Need to Feel the Pressure’: UCI Chief Says Cycling Is Far Cleaner; MPCC Issues Word of Caution" /&gt;&lt;/figure&gt;
+&lt;p&gt;Anti-doping debate continues after Pogačar and Seixas say cycling has swerved problems of earlier years.&lt;/p&gt;
+&lt;p&gt;Read the full article at &lt;a href="https://velo.outsideonline.com/road/road-racing/uci-chief-says-cycling-far-cleaner/"&gt;‘Riders Need to Feel the Pressure’: UCI Chief Says Cycling Is Far Cleaner; MPCC Issues Word of Caution&lt;/a&gt; on &lt;a href="https://velo.outsideonline.com/"&gt;Velo&lt;/a&gt;.&lt;/p&gt;</content>
+    <source>
+      <title>CyclingTips</title>
+      <link rel="self" href="https://cyclingtips.com/feed  "/>
+      <link rel="alternate" href="https://velo.outsideonline.com/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:a8653774-5ad4-5c14-b757-4e49b3547e02</id>
     <title>My Favorite Shoe of the Year Is One of the Cheapest in the WorldTour</title>
@@ -3822,25 +3841,6 @@ Regular Price Complete: $5,500 – Prebook Price: $4,950&lt;/p&gt;
     <content type="html">&lt;figure&gt;&lt;img src="https://feeds.llun.dev/media/8e2ea5397ce3de64a5227ed1e20684ab06b638577e135b2672021435058886e3.jpg" alt="Someone Is Boobytrapping Spain’s Iconic Coll de Rates Climb with Tacks" /&gt;&lt;/figure&gt;
 &lt;p&gt;Local cyclist Artem Shcherbyna reports a spate of punctures from tacks on the iconic climb and growing tensions as WorldTour teams arrive for winter camps.&lt;/p&gt;
 &lt;p&gt;Read the full article at &lt;a href="https://velo.outsideonline.com/news/coll-de-rates-tacks-cyclists-go-home-graffiti-tacks/"&gt;Someone Is Boobytrapping Spain’s Iconic Coll de Rates Climb with Tacks&lt;/a&gt; on &lt;a href="https://velo.outsideonline.com/"&gt;Velo&lt;/a&gt;.&lt;/p&gt;</content>
-    <source>
-      <title>CyclingTips</title>
-      <link rel="self" href="https://cyclingtips.com/feed  "/>
-      <link rel="alternate" href="https://velo.outsideonline.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:06e890b8-700a-5b49-88f8-87d7a434a880</id>
-    <title>Canyon’s $4,999 Endurace CF SLX 7 Review: Fast and Smooth, Until the Road Goes Up</title>
-    <updated>2026-12-02T12:00:40.000Z</updated>
-    <author>
-      <name>Josh Ross</name>
-    </author>
-    <published>2026-12-02T12:00:40.000Z</published>
-    <link rel="alternate" href="https://velo.outsideonline.com/road/road-gear/canyon-endurace-cf-slx-7-axs-review/"/>
-    <category term="Cycling"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://feeds.llun.dev/media/f62254bb3b4b7197212f2361a58e2dfda810871a28da5986d95c7ddf4be9d73a.jpg" alt="Canyon’s $4,999 Endurace CF SLX 7 Review: Fast and Smooth, Until the Road Goes Up" /&gt;&lt;/figure&gt;
-&lt;p&gt;Aero tube shapes and a 10mm-travel seatpost make the new CF SLX 7 AXS a standout for rough flats and wet weather, though climbing efficiency takes a hit.&lt;/p&gt;
-&lt;p&gt;Read the full article at &lt;a href="https://velo.outsideonline.com/road/road-gear/canyon-endurace-cf-slx-7-axs-review/"&gt;Canyon’s $4,999 Endurace CF SLX 7 Review: Fast and Smooth, Until the Road Goes Up&lt;/a&gt; on &lt;a href="https://velo.outsideonline.com/"&gt;Velo&lt;/a&gt;.&lt;/p&gt;</content>
     <source>
       <title>CyclingTips</title>
       <link rel="self" href="https://cyclingtips.com/feed  "/>
