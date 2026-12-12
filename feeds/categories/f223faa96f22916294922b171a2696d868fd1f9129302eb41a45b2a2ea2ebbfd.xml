@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57d3f462-3c71-59cb-b00d-30597a324979</id>
   <title>Apple — Feeds</title>
-  <updated>2026-12-12T08:01:09.000Z</updated>
+  <updated>2026-12-12T14:00:13.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,6 +11,70 @@
   <link rel="alternate" type="text/html" href="https://feeds.llun.dev/"/>
   <subtitle>Distinct stored items belonging to Apple</subtitle>
   <icon>https://feeds.llun.dev/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:5bafade6-dd29-5e47-aab6-d049f6da5582</id>
+    <title>Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More</title>
+    <updated>2026-12-12T14:00:13.000Z</updated>
+    <author>
+      <name>MacRumors Staff</name>
+    </author>
+    <published>2026-12-12T14:00:13.000Z</published>
+    <link rel="alternate" href="https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/"/>
+    <category term="Apple"/>
+    <content type="html">2026 is quickly drawing to a close, but Apple has one more significant batch of updates still to come with iOS 27.3 and related updates seemingly coming next week to deliver a number of new features and improvements.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/bd817bc885162bbf2f86de21801eb620e9026a3bd24211244d9245ceb82e159b.jpg" alt="" width="1600" height="900" /&gt;&#xD;&lt;br /&gt;
+This week also saw us taking a look ahead at Apple's hardware release plans for early 2027, plus another look at the iPhone Duo now that we've had six weeks to spend with it, so read on below for all of the details on these stories and more!&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;Top Stories&lt;/h2&gt;&#xD;&lt;br /&gt;
+&lt;h3&gt;iOS 27.3 Launches Next Week: Here's What's New&lt;/h3&gt;&#xD;&lt;br /&gt;
+Your iPhone is about to get better in several ways, with Apple likely set to release iOS 27.3 next week following this week's delivery of a release candidate version to beta testers. iOS 27.3 is the biggest update to iOS 27 we've had to date, adding several new features initially announced in September.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/56ca63874553b903b1ac7e3469f34f2cd394c36555c287af4b08483006548815.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+&lt;a href="https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"&gt;Check out our overview of everything we're expecting to see in iOS 27.3&lt;/a&gt;, including vertical tabs and Adaptive Dark Mode for Safari, Siri AI improvements, a revamped Health app, and more.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Apple's First New Products of 2027 Rumored&lt;/h3&gt;&#xD;&lt;br /&gt;
+In his &lt;em&gt;Power On&lt;/em&gt; newsletter over the weekend, &lt;em&gt;Bloomberg&lt;/em&gt;'s Mark Gurman said he &lt;a href="https://www.macrumors.com/2026/12/07/apples-first-new-products-of-2027-rumored/"&gt;expects Apple's first new products in 2027 to be&lt;/a&gt; an iPhone 18e, iPhone 18, updated entry-level iPad, new MacBook Neo, and updated MacBook Air models. Last month, he reported that Apple planned to introduce these devices around February or March next year.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/9fd1e0d75fdf8c8c25b7cd97c41409b7dc10f727ad876e7a5bb9e6fe4aa896c8.jpg" alt="" width="2302" height="1296" /&gt;&#xD;&lt;br /&gt;
+Gurman reiterated that Apple has some additional products planned for the first half of 2027, including the iPhone Air 2 and new iPad Air and iPad Pro models, but he said those devices "could be destined for a second wave during the early 2027 cycle" given that manufacturing of those devices is apparently "further behind."&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;iPhone Duo Six Weeks Later: Is It Worth $1,999?&lt;/h3&gt;&#xD;&lt;br /&gt;
+Now that it's been about six weeks since the iPhone Duo launched, &lt;a href="https://www.macrumors.com/2026/12/07/iphone-duo-six-weeks-later/"&gt;&lt;em&gt;MacRumors&lt;/em&gt; videographer Dan Barbera takes another look at the device&lt;/a&gt; and goes over how he's using it.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/bbe19924530f0d6cc6387047d562ec3ff79b86d85227f54af09a0d20465ba5d0.jpg" alt="" width="1422" height="800" /&gt;&#xD;&lt;br /&gt;
+Dan walks through the pros and cons of the ‌iPhone Duo‌, when he uses the inner and outer displays, how the cameras have worked out, reports of screen cracking, and who should buy Apple's $1,999 iPhone.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;iPhone 20 Pro Rumored to Get Major Durability Improvements&lt;/h3&gt;&#xD;&lt;br /&gt;
+Apple's &lt;a href="https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/"&gt;20th-anniversary iPhone could be over 30% more rigid&lt;/a&gt; thanks to the use of 3D-printed titanium, according to a new rumor.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/11fcaacf8fb760b7bc55180e930b350ac1578891c139556d7cab205e388bce2f.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+In a post on Weibo this week, the leaker known as "Fixed Focus Digital" claimed that preliminary data points to an increase in rigidity of over 30% for the "iPhone 20 Pro" models, alongside an 80% improvement in the impact resistance of core components. The leaker attributed the gains to the use of titanium powder.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+In addition to the revamped "iPhone 20 Pro," Apple &lt;a href="https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/"&gt;may also be planning to release more traditional "iPhone 19 Pro" models at the same time&lt;/a&gt;, similar to the 2017 launch when the iPhone X debuted alongside more familiar iPhone 8 designs.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Apple Working on New Material Following 'FineWoven' and 'TechWoven'&lt;/h3&gt;&#xD;&lt;br /&gt;
+In 2023, Apple stopped selling leather accessories and introduced a replacement material called "FineWoven," but iPhone cases using this fabric were prone to scratches and stains. Apple went back to the drawing board and introduced a more durable "TechWoven" fabric a few years later, and now it is working on another new material.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/e954658a12f8081ca65e4bf829353e60a789ddd78604f85bc60b25cf77c8cb1f.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+In his &lt;em&gt;Power On&lt;/em&gt; newsletter this week, &lt;em&gt;Bloomberg&lt;/em&gt;'s Mark Gurman said Apple is in the early stages of exploring a &lt;a href="https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/"&gt;replacement for TechWoven that "feels a lot more like real leather."&lt;/a&gt; He said this material is based on mycelium, which is a network of root-like fibers found in fungi such as mushrooms and can be made to have a leather-like feel.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Robotic HomeView With Movable Arm Could Launch in 2027&lt;/h3&gt;&#xD;&lt;br /&gt;
+Apple wants to &lt;a href="https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"&gt;release a new version of the HomeView with a robotic arm in 2027&lt;/a&gt;, reports &lt;em&gt;Bloomberg&lt;/em&gt;. If Apple meets its development goal and fixes issues with hardware and software, the product could be previewed as soon as WWDC and could launch before the end of the year.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/a73a5cf3b48fe1523cc1bb1098c450f3c2e32ba969a7d8ae62f72a5705a2cca8.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+The tabletop robot would be a higher-end version of the HomeView, with a roughly 9-inch display and an adjustable limb that can move the screen around as needed. The arm supports vertical and horizontal movement, and the base can rotate 360 degrees.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;MacRumors Newsletter&lt;/h2&gt;&#xD;&lt;br /&gt;
+Each week, we publish an email newsletter like this highlighting the top Apple stories, making it a great way to get a bite-sized recap of the week hitting all of the major topics we've covered and tying together related stories for a big-picture view.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+So if you want to have &lt;a href="https://mailchi.mp/macrumors/dec-10-2026"&gt;top stories&lt;/a&gt; like the above recap delivered to your email inbox each week, &lt;b&gt;&lt;a href="https://eepurl.com/OHdUX"&gt;subscribe to our newsletter&lt;/a&gt;&lt;/b&gt;!&lt;div&gt;Tag: &lt;a href="https://www.macrumors.com/guide/top-stories/"&gt;Top Stories&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/"&gt;Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/top-stories-ios-27-3-next-week-apples-early-2027-release-plans-and-more.2496393/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
+    <source>
+      <title>MacRumors: Mac News and Rumors - All Stories</title>
+      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
+      <link rel="alternate" href="https://www.macrumors.com"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:5f7c87a9-68cc-5199-bc6c-d0fb5e2c7973</id>
     <title>Near-mint, A13 Bionic, and $149 off, this refurbished iPad 9th Gen is just $179.99</title>
@@ -1763,32 +1827,6 @@ For more details about Managed Financing and Restricted Mode, read Apple's &lt;a
 There are no on-device notes that mention what's new in the update, but Apple's &lt;a href="https://support.apple.com/en-us/127196"&gt;HomeView software support document&lt;/a&gt; hasn't been updated yet.&#xD;&lt;br /&gt;
 &#xD;&lt;br /&gt;
 HomeView updates can be downloaded through the Settings app on the device itself or through the Home app.&lt;div&gt;Related Roundup: &lt;a href="https://www.macrumors.com/roundup/apple-homeview/"&gt;Apple HomeView&lt;/a&gt;&lt;/div&gt;&lt;div&gt;Buyer's Guide: &lt;a href="https://buyersguide.macrumors.com/#HomeView"&gt;HomeView (Buy Now)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;Related Forum: &lt;a href="https://forums.macrumors.com/forums/homepod-homeview-carplay-%E2%80%93-home-auto-tech.193"&gt;HomePod, HomeView, CarPlay – Home &amp;amp; Auto Tech&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"&gt;Apple Releases 27.3 HomeView Software Update&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/apple-releases-27-3-homeview-software-update.2496268/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
-    <source>
-      <title>MacRumors: Mac News and Rumors - All Stories</title>
-      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
-      <link rel="alternate" href="https://www.macrumors.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2fcea8c3-65ad-5593-aec4-2c527489482a</id>
-    <title>Google Adds Chat-Based Skill Building to Gemini in Chrome</title>
-    <updated>2026-12-10T18:00:06.000Z</updated>
-    <author>
-      <name>Juli Clover</name>
-    </author>
-    <published>2026-12-10T18:00:06.000Z</published>
-    <link rel="alternate" href="https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/"/>
-    <category term="Apple"/>
-    <content type="html">Google today made Gemini in Chrome more powerful with new skill creation and automation features.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-&lt;img src="https://feeds.llun.dev/media/411e3fa45614913088cc7d7425f40b2391bbdd9f288aa9513e06759a90628f44.jpg" alt="" width="2000" height="1125" /&gt;&#xD;&lt;br /&gt;
-Chrome users can now attach files to a skill along with instructions, and Gemini will use the context in the files when running the skill, so the user doesn't have to add an extensive prompt with each request. Examples include style guides, checklists, and writing samples.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-There's an option to build a skill with Gemini in Chrome through a text conversation. Users can still customize skills in the skills library, but describing a skill in plain language makes the feature more accessible. Skills can also be imported or exported in the SKILL.md format, and a virus scan will check for prompt injection, malware, and phishing sites.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-Gemini can automatically apply saved skills when the skill fits the page and what the user is doing. Google gives an example of a writing sample skill that activates when the user asks Gemini to draft an email. Gemini's ability to use a skill automatically can be turned off on a per-skill basis, and users can continue to run skills manually. Gemini will also get permission before sensitive actions like sending an email.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-The new features are rolling out to the desktop version of Chrome starting today.&lt;div&gt;Tags: &lt;a href="https://www.macrumors.com/guide/chrome/"&gt;Chrome&lt;/a&gt;, &lt;a href="https://www.macrumors.com/guide/gemini/"&gt;Gemini&lt;/a&gt;, &lt;a href="https://www.macrumors.com/guide/google/"&gt;Google&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/"&gt;Google Adds Chat-Based Skill Building to Gemini in Chrome&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/google-adds-chat-based-skill-building-to-gemini-in-chrome.2496266/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
     <source>
       <title>MacRumors: Mac News and Rumors - All Stories</title>
       <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>

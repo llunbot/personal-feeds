@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:44ee583a-38ad-5968-af34-ef0b7a33a378</id>
   <title>Thai — Feeds</title>
-  <updated>2026-12-12T12:47:00.000Z</updated>
+  <updated>2026-12-12T13:12:16.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,6 +11,28 @@
   <link rel="alternate" type="text/html" href="https://feeds.llun.dev/"/>
   <subtitle>Distinct stored items belonging to Thai</subtitle>
   <icon>https://feeds.llun.dev/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:feafc68c-855b-5a1c-a910-fb145e7f6376</id>
+    <title>เปิดตัว Armored Core ภาคใหม่ Prisoner's Vigil เกมขนาดใหญ่สุดที่เคยสร้าง เน้นคัสตอมหุ่นยนต์</title>
+    <updated>2026-12-12T13:12:16.000Z</updated>
+    <author>
+      <name>mk</name>
+    </author>
+    <published>2026-12-12T13:12:16.000Z</published>
+    <link rel="alternate" href="https://www.blognone.com/node/152399"/>
+    <category term="Thai"/>
+    <content type="html">&lt;p&gt;FromSoftware และ Bandai Namco เปิดตัว &lt;strong&gt;Armored Core Prisoner's Vigil&lt;/strong&gt; ภาคใหม่ของเกมสงครามหุ่นยนต์ Armored Core ที่นับเป็นภาคเจ็ดแล้ว&lt;/p&gt;
+&lt;p&gt;เนื้อเรื่องของ Prisoner's Vigil ไม่ได้ต่อจาก &lt;a href="https://www.blognone.com/node/131808"&gt;Armored Core VI Fires of Rubicon ที่ออกในปี 2023&lt;/a&gt; (ซึ่งภาค 6 เองก็เป็นรีบูท แยกจักรวาลจากภาค 1-5) เป็นเนื้อเรื่องใหม่เลย เหตุการณ์เกิดในดาวไม่ทราบชื่อที่เต็มไปด้วยกำแพงเหล็ก มีดวงอาทิตย์เทียมเป็นศูนย์กลางพลังงานของดวงดาว และฝ่ายต่างๆ ในดาวดวงนี้ต้องต่อสู้กันเพื่อแย่งชิงทรัพยากรนี้&lt;/p&gt;
+&lt;p&gt;ตัวเอกเป็นนักโทษในกองร้อยนักโทษ (prison unit) ของฝ่ายรัฐบาล ถูกบังคับให้ต้องขับหุ่นยนต์ต่อสู้กับฝ่ายกบฎ และค่อยๆ เรียนรู้จุดประสงค์ที่แท้จริงของฝ่ายกบฎ&lt;/p&gt;
+&lt;p&gt;จุดเด่นของเกมภาคนี้คือ การคัสตอมหุ่นยนต์ Armored Core (AC) ได้ละเอียดมาก มีชิ้นส่วนหลายร้อยชิ้นให้เลือกปรับแต่งหุ่นยนต์ของเราเอง และรองรับการเล่นโหมด co-op กับเพื่อนอีกคน ใช้ชื่อโหมดว่า Remote Wingmate System สามารถแชร์หุ่นของเราให้เพื่อนได้ด้วย การเล่นรองรับ crossplay ข้ามแพลตฟอร์ม&lt;/p&gt;
+&lt;p&gt;FromSoftware บอกว่า Prisoner's Vigil เป็นเกม Armored Core ที่มีขนาดใหญ่ที่สุดเท่าที่เคยสร้างมา เกมลง PS5, Xbox Series X|S, พีซี มีกำหนดวางขายคร่าวๆ ปี 2027&lt;/p&gt;
+&lt;p&gt;ที่มา - &lt;a href="https://en.bandainamcoent.eu/armored-core/news/players-fight-together-or-alone-armored-core-prisoners-vigil-new-entry-the"&gt;Bandai Namco&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Blognone</title>
+      <link rel="self" href="https://www.blognone.com/node/feed"/>
+      <link rel="alternate" href="https://www.blognone.com/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:9e308062-7114-554d-852d-031c76f3e824</id>
     <title>Cloudflare เตรียมปิดบริการ 1.1.1.1 ในเบลเยียม บอกเป็นผลจากคำสั่งศาล และอาจสร้างผลกระทบในวงกว้างได้</title>
@@ -232,25 +254,6 @@
     <content type="html">&lt;p&gt;Capcom ประกาศทำเกมทนายว่าความในชั้นศาล Ace Attorney ภาคใหม่ในชื่อ &lt;strong&gt;Ace Attorney: Next Chapter&lt;/strong&gt; (นับเป็นภาคเจ็ด) หลังห่างหายไปนานถึง 10 ปีเต็ม (ภาคหลักภาคสุดท้ายคือ Ace Attorney – Spirit of Justice บนเครื่อง 3DS ในปี 2017 แล้วพอร์ตไปยังเครื่องอื่นในภายหลัง)&lt;/p&gt;
 &lt;p&gt;ในเทรลเลอร์ของเกมภาคนี้ เราเห็นตัวละครหลัก Phoenix Wright ที่ยังอายุค่อนข้างเด็ก (อาจเป็น prequel?) แ และมีเครดิตชื่อ Shu Takumi ผู้กำกับและผู้เขียนบทเกม 3 ภาคแรก กลับมาอีกครั้งในฐานะผู้เขียนบทด้วย (ก่อนหน้านี้เขาแยกไปทำเกม The Great Ace Attorney ที่เป็นภาคแยก ย้อนอดีตไปยุคเมจิ)&lt;/p&gt;
 &lt;p&gt;เกมประกาศลง PS5, Xbox Series X|S, Switch 2, พีซี ยังไม่ประกาศวันวางขาย&lt;/p&gt;</content>
-    <source>
-      <title>Blognone</title>
-      <link rel="self" href="https://www.blognone.com/node/feed"/>
-      <link rel="alternate" href="https://www.blognone.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:504bf195-30d6-55bf-9432-da0ed112342f</id>
-    <title>เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021</title>
-    <updated>2026-12-12T02:52:54.000Z</updated>
-    <author>
-      <name>mk</name>
-    </author>
-    <published>2026-12-12T02:52:54.000Z</published>
-    <link rel="alternate" href="https://www.blognone.com/node/152389"/>
-    <category term="Thai"/>
-    <content type="html">&lt;p&gt;Hazelight Studios สตูดิโอเกมจากสวีเดน เจ้าของ &lt;a href="https://www.blognone.com/node/126250"&gt;เกม It Takes Two ที่ชนะรางวัลเกมยอดเยี่ยมแห่งปี 2021&lt;/a&gt; เปิดตัวเกมภาคใหม่ชื่อ &lt;strong&gt;It Takes Another Two&lt;/strong&gt; ที่ยังคงแนวทางเกมเล่นสองคนแบบ co-op เหมือนเดิม&lt;/p&gt;
-&lt;p&gt;It Takes Another Two ใช้ตัวละครชายคนเดิมคือคุณพ่อ Cody แต่เปลี่ยนตัวละครหญิงมาเป็น Rose ลูกสาวที่เติบโตขึ้นแล้ว (ยังไม่รู้ว่าคุณแม่ May หายไปไหน) ส่วนหน้าตาของเกมเพลย์ว่าต่างจากภาคแรกอย่างไร ก็ยังไม่ได้เปิดเผยให้เห็นกัน&lt;/p&gt;
-&lt;p&gt;เกมยังได้ EA เป็นผู้จัดจำหน่ายเหมือนภาคแรก ประกาศวันขายปี 2028 ลง PS5, Xbox Series X|S และพีซี&lt;/p&gt;</content>
     <source>
       <title>Blognone</title>
       <link rel="self" href="https://www.blognone.com/node/feed"/>
