@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57d3f462-3c71-59cb-b00d-30597a324979</id>
   <title>Apple — Feeds</title>
-  <updated>2026-12-19T08:00:49.000Z</updated>
+  <updated>2026-12-19T14:00:12.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,6 +11,72 @@
   <link rel="alternate" type="text/html" href="https://feeds.llun.dev/"/>
   <subtitle>Distinct stored items belonging to Apple</subtitle>
   <icon>https://feeds.llun.dev/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:50c68089-f348-5fe7-984c-b303529c7de8</id>
+    <title>Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More</title>
+    <updated>2026-12-19T14:00:12.000Z</updated>
+    <author>
+      <name>MacRumors Staff</name>
+    </author>
+    <published>2026-12-19T14:00:12.000Z</published>
+    <link rel="alternate" href="https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/"/>
+    <category term="Apple"/>
+    <content type="html">Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the public release.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/e2cd5c354f5967e9bb936b39bbe028879df300888fc401bbfcde065b0232c5e0.jpg" alt="" width="1600" height="900" /&gt;&#xD;&lt;br /&gt;
+This week also saw the first betas from the OS 27.4 cycle, while we also discussed rumors about next year's Apple Watch models and speculation about future AirPods Max, so read on below for all of the details!&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;Top Stories&lt;/h2&gt;&#xD;&lt;br /&gt;
+&lt;h3&gt;iOS 27.3 Features: Everything New&lt;/h3&gt;&#xD;&lt;br /&gt;
+Apple this week &lt;a href="https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"&gt;released iOS 27.3 to the public&lt;/a&gt;, introducing a &lt;a href="https://www.macrumors.com/guide/ios-27-3-features/"&gt;long list of new features&lt;/a&gt;. iOS 27.3 is Apple's second major iOS 27 update, and it brings new capabilities to Siri AI, expands Apple Intelligence to the Health app with an entirely revamped interface, and much more.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/34d15ec9b771f19e8f0473799ff989965f48a5b7964e407c79733473e072ccf4.jpg" alt="" width="1600" height="900" /&gt;&#xD;&lt;br /&gt;
+Safari gets an option for vertical tab organization and Adaptive Dark Mode for websites that don't natively offer one, iPhone Duo gets several enhancements like face unlock and unlock when closed settings, and more, so &lt;a href="https://www.macrumors.com/guide/ios-27-3-features/"&gt;check out our complete overview of everything new&lt;/a&gt; and &lt;a href="https://www.macrumors.com/2026/12/14/ios-27-3-release-notes/"&gt;Apple's full release notes&lt;/a&gt; for all of the details.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Everything New in iOS 27.4 Beta 1&lt;/h3&gt;&#xD;&lt;br /&gt;
+With iOS 27.3 officially out the door, Apple has now &lt;a href="https://www.macrumors.com/guide/ios-27-4-beta-features/"&gt;begun testing on iOS 27.4&lt;/a&gt;, which won't be released to the public until after the holidays.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/77776324faa7bc99cd92ff08cbfdcebf57c4456c0503e809046bc6c17fdabeb7.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+Changes in the first beta include a new image search option in Safari, new Siri Ai voice options for Irish, South African, and Australian English, a dynamic option for the default iPhone Duo wallpaper that automatically changes between light and dark depending on the time of day, and more.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year&lt;/h3&gt;&#xD;&lt;br /&gt;
+&lt;em&gt;Bloomberg&lt;/em&gt;'s Mark Gurman this week said to &lt;a href="https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"&gt;expect "major changes" to the Apple Watch on both the hardware and software fronts next year&lt;/a&gt;.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/5fced780853068ae2b9fd5693b13609984ba7160b91a7b5c03a181e2c7e2c1fb.jpg" alt="" width="1600" height="899" /&gt;&#xD;&lt;br /&gt;
+In his &lt;em&gt;Power On&lt;/em&gt; newsletter, Gurman wrote that Apple is preparing to "shake up" the Apple Watch experience, with "full redesigns" possible for the Apple Watch Series 13, Apple Watch Ultra 5, and Apple Watch SE 4 next year. He said the overhaul will go beyond hardware, with Apple apparently also eyeing a "fundamental rethinking" of watchOS.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+Gurman said the watchOS 28 revamp will be centered on health and fitness tracking and informed by the realization that "people don't really download new apps to their watches or jump in and out of them nearly as much as the company envisioned" when the Apple Watch launched back in 2015. The exact changes remain to be seen.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash&lt;/h3&gt;&#xD;&lt;br /&gt;
+Alongside iOS 27.3 and other updates this week, Apple also released watchOS 27.3 to the public, but without two major features that had been in the beta versions: Siri Recap and Live Rewind. &lt;a href="https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"&gt;Apple says it is delaying the public release of the features&lt;/a&gt; to incorporate customer feedback and add further refinements.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/4c330c486bf1e7dcbbf1361d8a3bc2680d87e0ddfbc0b178c97d5e40937cfffb.jpg" alt="" width="1672" height="941" /&gt;&#xD;&lt;br /&gt;
+Siri Recap listens to conversations throughout the day and generates AI summaries of them for review, while Live Rewind constantly buffers the previous 15 seconds of audio in the watch's environment, allowing you to replay it if you missed something that was said. The new features have been the subject of criticism over privacy issues, with some government officials assessing whether they may violate laws around recording consent.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Verizon Now Supports iPhone Handoff for $10 a Month&lt;/h3&gt;&#xD;&lt;br /&gt;
+Verizon this week &lt;a href="https://www.macrumors.com/2026/12/14/verizon-iphone-handoff/"&gt;added support for iPhone Handoff&lt;/a&gt;, a feature that allows one phone number to be shared across two iPhones. Verizon is charging $10 per month for iPhone Handoff, which is twice what T-Mobile charges.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/14075f1d3f5a0ba5807f430e648c99b4605a833981bb41e1065448bf509de176.jpg" alt="" width="1672" height="941" /&gt;&#xD;&lt;br /&gt;
+Alongside a main iPhone, a user can select a companion iPhone that serves as a secondary device and swap between them as needed. When a number is moved from one phone to another, calls, voicemail, messages, and Find My location transfer to the active iPhone. Data synced with iCloud will update across devices, and third-party apps work on both. A connected Apple Watch does not switch over, and features such as Call Forwarding and Caller ID remain linked to the main iPhone.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;AirPods Max 3: Everything to Expect&lt;/h3&gt;&#xD;&lt;br /&gt;
+Apple's &lt;a href="https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"&gt;next-generation AirPods Max&lt;/a&gt; could launch as soon as next year, following this year's update focused on the H2 chip and new audio features.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/3fd1617b470a75438bda56a697d1185a689549234ba3d5722d6ee9ea9b438233.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+According to Apple supply chain analyst Ming-Chi Kuo, a lighter successor to the AirPods Max will enter mass production in 2027. Kuo made the prediction in May 2025 without specifying how much weight Apple intends to remove or what materials it might use. All AirPods Max models released so far weigh approximately 386 grams, excluding the Smart Case.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+The forecast predates the ‌AirPods Max 2‌, so it is unclear whether Apple's plans have changed. This year's new model did not deliver the weight reduction Kuo described, suggesting that it is still on the table for next year. &lt;a href="https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"&gt;Check out our full recap&lt;/a&gt; to see what else we might see in the next AirPods Max.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;MacRumors Newsletter&lt;/h2&gt;&#xD;&lt;br /&gt;
+Each week, we publish an email newsletter like this highlighting the top Apple stories, making it a great way to get a bite-sized recap of the week hitting all of the major topics we've covered and tying together related stories for a big-picture view.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+So if you want to have &lt;a href="https://mailchi.mp/macrumors/dec-17-2026"&gt;top stories&lt;/a&gt; like the above recap delivered to your email inbox each week, &lt;b&gt;&lt;a href="https://eepurl.com/OHdUX"&gt;subscribe to our newsletter&lt;/a&gt;&lt;/b&gt;!&lt;div&gt;Tag: &lt;a href="https://www.macrumors.com/guide/top-stories/"&gt;Top Stories&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/"&gt;Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/top-stories-ios-27-3-released-ios-27-4-beta-apple-watch-redesigns-and-more.2496949/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
+    <source>
+      <title>MacRumors: Mac News and Rumors - All Stories</title>
+      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
+      <link rel="alternate" href="https://www.macrumors.com"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:bbd29aea-d0e3-5faf-bd27-10f17a36cc03</id>
     <title>Ask ChatGPT and Claude the same question, then merge the answers, for $60</title>
@@ -9657,30 +9723,6 @@ To get the new betas, you can sign up on &lt;a href="https://beta.apple.com/"&gt
       <title>Macworld</title>
       <link rel="self" href="http://www.macworld.com/index.rss"/>
       <link rel="alternate" href="https://www.macworld.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b795ad47-c338-5b2d-93e4-a3bdb42a0fde</id>
-    <title>Apple Sports App Updated With These New Features</title>
-    <updated>2026-12-17T16:00:55.000Z</updated>
-    <author>
-      <name>Joe Rossignol</name>
-    </author>
-    <published>2026-12-17T16:00:55.000Z</published>
-    <link rel="alternate" href="https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/"/>
-    <category term="Apple"/>
-    <content type="html">&lt;a href="https://apps.apple.com/us/app/apple-sports/id6446788829"&gt;Apple Sports&lt;/a&gt; was updated today with real-time weather updates for events, a 2026–27 NCAA college football playoff bracket, and two more soccer leagues.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-&lt;img src="https://feeds.llun.dev/media/5776e7bf9d90af95bf261592bf3ef863fe65f7d405f6c26092990e633b555586.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
-The release notes for version 4.7 of the Apple Sports app:&lt;blockquote&gt;• Get real-time weather updates for events, so you can keep up with how it's affecting the game. You can track temperature, wind speed, precipitation, humidity, and more.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-• The College Football Playoff bracket is here. See playoff matchups and results at a glance, keep up with your favorite bowl games, and see who wins the championship in January.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-• The soccer lineup continues to grow, with the Belgian Challenger Pro League and Dutch Eerste Divisie.&lt;/blockquote&gt;Launched in 2024, the Apple Sports app shows scores, stats, standings, and more for a variety of leagues and events, including the NFL, MLB, NBA, NHL, NASCAR, F1, Premier League, PGA TOUR, and more. The app remains available on the iPhone only.&lt;div&gt;Tag: &lt;a href="https://www.macrumors.com/guide/apple-sports/"&gt;Apple Sports&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/"&gt;Apple Sports App Updated With These New Features&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/apple-sports-app-updated-with-these-new-features.2496826/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
-    <source>
-      <title>MacRumors: Mac News and Rumors - All Stories</title>
-      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
-      <link rel="alternate" href="https://www.macrumors.com"/>
     </source>
   </entry>
   <entry>
