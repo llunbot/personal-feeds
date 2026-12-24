@@ -27,7 +27,7 @@
       <outline type="rss" text="Articles on Smashing Magazine — For Web Designers And Developers" title="Articles on Smashing Magazine — For Web Designers And Developers" xmlUrl="https://www.smashingmagazine.com/feed/" htmlUrl="https://www.smashingmagazine.com/"/>
       <outline type="rss" text="Information is Beautiful" title="Information is Beautiful" xmlUrl="https://www.informationisbeautiful.net/feed" htmlUrl="https://informationisbeautiful.net"/>
       <outline type="rss" text="Blog – WebKit" title="Blog – WebKit" xmlUrl="https://webkit.org/blog/feed/" htmlUrl="https://webkit.org"/>
-      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="http://feeds.arstechnica.com/arstechnica/BAaf" htmlUrl="https://arstechnica.com"/>
+      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" htmlUrl="https://arstechnica.com"/>
       <outline type="rss" text="Links for the intellectually curious, ranked by readers." title="Hacker News" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com"/>
       <outline type="rss" text="Simon Willison’s Weblog" title="Simon Willison’s Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/"/>
       <outline type="rss" text="LessWrong" title="LessWrong" xmlUrl="https://www.lesswrong.com/feed.xml?view=curated-rss" htmlUrl="https://www.lesswrong.com/"/>
@@ -44,8 +44,7 @@
       <outline type="rss" text="cc :: somkiat" title="cc :: somkiat" xmlUrl="https://www.somkiat.cc/feed/" htmlUrl="https://www.somkiat.cc"/>
       <outline type="rss" text="icez network" title="icez network" xmlUrl="https://www.icez.net/blog/feed" htmlUrl="https://www.icez.net/blog"/>
       <outline type="rss" text="neizod&apos;s speculation" title="neizod&apos;s speculation" xmlUrl="https://neizod.github.io/feed.xml" htmlUrl="https://neizod.github.io/"/>
-      <outline type="rss" text="Thanapon" title="Thanapon" xmlUrl="https://thanapon.info/feed/" htmlUrl="https://thanapon.info"/>
-      <outline type="rss" text="เม่น • บล็อก" title="เม่น • บล็อก" xmlUrl="https://menn.blog/rss/" htmlUrl="https://menn.blog/"/>
+      <outline type="rss" text="เม่น • บล็อก" title="เม่น • บล็อก" xmlUrl="https://menn.me/feed" htmlUrl="https://menn.me/"/>
       <outline type="rss" text="tAp&apos;s blog" title="tAp&apos;s blog" xmlUrl="http://visibletrap.blogspot.com/feeds/posts/default" htmlUrl="http://visibletrap.blogspot.com/"/>
     </outline>
   </body>
