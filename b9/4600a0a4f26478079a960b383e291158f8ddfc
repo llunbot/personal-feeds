@@ -1,0 +1,19 @@
+.github/workflows/feeds.yml
+  s_303941213df273::t_788fde3344e278 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b94600a0a4f26478079a960b383e291158f8ddfc",
+  "prompts": {},
+  "sessions": {
+    "s_303941213df273": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_303941213df273",
+        "model": "unknown"
+      },
+      "human_author": "Maythee Anegboonlap <contact@llun.dev>"
+    }
+  }
+}
