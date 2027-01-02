@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57d3f462-3c71-59cb-b00d-30597a324979</id>
   <title>Apple — Feeds</title>
-  <updated>2027-01-02T12:00:04.000Z</updated>
+  <updated>2027-01-02T14:00:12.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,6 +11,76 @@
   <link rel="alternate" type="text/html" href="https://feeds.llun.dev/"/>
   <subtitle>Distinct stored items belonging to Apple</subtitle>
   <icon>https://feeds.llun.dev/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:b02c3e06-d1c9-5846-abb9-0abae144c58f</id>
+    <title>Top Stories: Apple's 2027 Plans, iPhone Rumors, and More</title>
+    <updated>2027-01-02T14:00:12.000Z</updated>
+    <author>
+      <name>MacRumors Staff</name>
+    </author>
+    <published>2027-01-02T14:00:12.000Z</published>
+    <link rel="alternate" href="https://www.macrumors.com/2027/01/02/top-stories-apple-2027-plans/"/>
+    <category term="Apple"/>
+    <content type="html">Happy New Year! After a busy 2026 for Apple, it looks like 2027 might end being even busier, so buckle up and enjoy the ride!&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/509a71024154c22462afc3d544fc1197bb98e3f27cb4b38cae0e2d8cae4ca08b.jpg" alt="" width="1600" height="900" /&gt;&#xD;&lt;br /&gt;
+We've got a full guide outlining what we're expecting from Apple this year, plus fresh rumors specifically about a couple of the upcoming iPhone models, as well as a look back at rumors for the original iPhone 20 years ago, so read on below for all of the details on these stories and more!&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;Top Stories&lt;/h2&gt;&#xD;&lt;br /&gt;
+&lt;h3&gt;Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More&lt;/h3&gt;&#xD;&lt;br /&gt;
+Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th anniversary of the iPhone, so Apple has something special planned. We're also expecting Apple's first AI smart glasses to compete with the Meta glasses.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/d17b189ff12ae0d852303cf4f5bc92db83e5a0d96334fc6b0fd2301b7f706ddf.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+For all of the details, be sure to check out our &lt;a href="https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"&gt;complete overview of everything we're expecting to see in 2027&lt;/a&gt;.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries&lt;/h3&gt;&#xD;&lt;br /&gt;
+We're hearing conflicting rumors about the upcoming redesign for this year's 20th-anniversary "iPhone 20 Pro" models, with &lt;a href="https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"&gt;one report claiming the devices will be slightly wider&lt;/a&gt; than the current designs and support larger batteries while &lt;a href="https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/"&gt;another report claims they will be "slightly smaller."&lt;/a&gt;&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/11fcaacf8fb760b7bc55180e930b350ac1578891c139556d7cab205e388bce2f.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+The two claims aren't necessarily incompatible and may refer to different aspects of the devices, and the rumored curved edges may make the new models feel smaller and more comfortable in the hand, but we'll have to see how things develop in the coming months.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+This week also saw an &lt;a href="https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/"&gt;alleged photo leak of an updated MagSafe component design&lt;/a&gt; from the iPhone 20 Pro models, featuring a small inner ring of magnets to complement the current design's large ring around the edge of the charging coil.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Your AirPods Pro 3 Might Be Eating Your iPhone's Storage&lt;/h3&gt;&#xD;&lt;br /&gt;
+There is a &lt;a href="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"&gt;bug tied to Apple's latest AirPods Pro 3 firmware&lt;/a&gt; that is quietly filling up iPhone storage on some devices.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/0d756667ab59b8c9fca388843f555df70fa45a667eb02afd05a757be09503f75.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+Apple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available. When the ‌AirPods Pro 3‌ are connected to an iPhone, the iPhone checks for firmware updates. Apple's firmware checker is telling the iPhone yes, new firmware is available, so the iPhone downloads the firmware and unpacks it.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it. Later, when the iPhone asks again, the process repeats. New copies of the firmware are unpacked and rejected faster than iOS can clear them out, and while we've personally seen the issue take up on the order of 300MB of storage space, some users have reported as much as over 100GB of space being taken up by the firmware copies.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera&lt;/h3&gt;&#xD;&lt;br /&gt;
+The Chinese leaker known as "Fixed Focus Digital" is increasingly confident that the &lt;a href="https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"&gt;second-generation iPhone Duo will feature a rear camera module similar to that of the iPhone 18 Pro&lt;/a&gt;.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/676472b3b948794daf82f13bc97ac9511fdf5f3bdbd84167fd852a7ca3e3c3b1.jpg" alt="" width="2500" height="1406" /&gt;&#xD;&lt;br /&gt;
+"The ‌iPhone Duo‌ 2's camera module is expected to follow that of the ‌iPhone 18 Pro‌," Fixed Focus Digital wrote in post this week on Weibo, via machine translation. "Confidence in this has increased," they added.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+The reference to the "camera module" raises the possibility that the similarities could extend to the cameras themselves. Fixed Focus Digital did not say whether the ‌iPhone Duo‌ 2 will gain a dedicated Telephoto camera or a LiDAR Scanner as are found on the iPhone 18 Pro models.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;Gmail to Lose Two Features in January&lt;/h3&gt;&#xD;&lt;br /&gt;
+In January 2027, &lt;a href="https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/"&gt;Google will discontinue two features&lt;/a&gt; that allow Gmail users to receive and organize messages from other email providers.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/495ddfcd5ce5c4297e6ad4457214c7b52842e12e0e2fdf804a0e96682b6ca3cd.png" alt="" width="2240" height="1260" /&gt;&#xD;&lt;br /&gt;
+The first is "Check mail from other accounts," which automatically imports messages from another email account into Gmail on the web. Once Google removes the feature, new messages will still arrive in the original inbox, but Gmail will stop importing them. Previously imported messages will remain in Gmail.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+Google is also discontinuing Gmailify, which applies Gmail's spam filters and inbox categories to linked accounts such as Yahoo Mail and Outlook. Google has not specified an exact date for either change.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h3&gt;What the Original iPhone Rumors Got Right and Wrong 20 Years Ago&lt;/h3&gt;&#xD;&lt;br /&gt;
+Twenty years ago this month, &lt;a href="https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/"&gt;Apple's first iPhone was rumored to have a slide-out keyboard and two batteries&lt;/a&gt;, one for phone calls and the other for listening to music. Digg co-founder Kevin Rose shared the details on the "Diggnation" podcast. He said the two batteries would share a single charger.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;img src="https://feeds.llun.dev/media/09f6291457756dafbfd3c220fe51183de4ce49db8fd1ba34fefc8244cdefec50.jpg" alt="" width="2048" height="1152" /&gt;&#xD;&lt;br /&gt;
+A number of other rumors, some right and some wrong, circulated ahead of the January 2007 unveiling, and we've revisited a few of them for a bit of nostalgia ahead of the milestone anniversary.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+&lt;h2&gt;MacRumors Newsletter&lt;/h2&gt;&#xD;&lt;br /&gt;
+Each week, we publish an email newsletter like this highlighting the top Apple stories, making it a great way to get a bite-sized recap of the week hitting all of the major topics we've covered and tying together related stories for a big-picture view.&#xD;&lt;br /&gt;
+&#xD;&lt;br /&gt;
+So if you want to have &lt;a href="https://mailchi.mp/macrumors/dec-31-2026"&gt;top stories&lt;/a&gt; like the above recap delivered to your email inbox each week, &lt;b&gt;&lt;a href="https://eepurl.com/OHdUX"&gt;subscribe to our newsletter&lt;/a&gt;&lt;/b&gt;!&lt;div&gt;Tag: &lt;a href="https://www.macrumors.com/guide/top-stories/"&gt;Top Stories&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2027/01/02/top-stories-apple-2027-plans/"&gt;Top Stories: Apple's 2027 Plans, iPhone Rumors, and More&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/top-stories-apples-2027-plans-iphone-rumors-and-more.2497898/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
+    <source>
+      <title>MacRumors: Mac News and Rumors - All Stories</title>
+      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
+      <link rel="alternate" href="https://www.macrumors.com"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:27b1a5b6-174a-5fb3-b589-40cb0d2da506</id>
     <title>Gmail Is Losing Two Features This Month: Here's What to Do</title>
@@ -5670,36 +5740,6 @@ The new media hub appears in WhatsApp beta for iOS 26.49.10.72, and &lt;em&gt;WA
     <content type="html">&lt;img src="https://feeds.llun.dev/media/1121d28934894fa7176e31ec8171381802fda2b0844f6a7fbcc3a283d06bf6e3.png" alt="" width="160" height="84" /&gt;Apple users who &lt;a href="https://www.macrumors.com/2025/05/07/apple-users-claims-siri-spying-lawsuit/"&gt;claimed&lt;/a&gt; a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports &lt;em&gt;&lt;a href="https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"&gt;9to5Mac&lt;/a&gt;&lt;/em&gt;. The settlement's &lt;a href="https://www.lopezvoiceassistantsettlement.com/"&gt;website&lt;/a&gt; says payments are going out on a rolling basis to eligible Class Members who successfully had their first one deposited, but it doesn't give an amount.&#xD;&lt;br /&gt;
 &#xD;&lt;br /&gt;
 The first payouts arrived in accounts in &lt;a href="https://www.cbsnews.com/news/lopez-voice-assistant-payout-settlement-website-lawsuit-apple-siri/"&gt;January&lt;/a&gt; under the name "Lopez Voice Assistant" and ranged from $8 to $40. Apple &lt;a href="https://www.macrumors.com/2025/01/02/apple-settles-siri-spying-lawsuit/"&gt;settled&lt;/a&gt; the &lt;a href="https://www.macrumors.com/2025/05/07/apple-users-claims-siri-spying-lawsuit/"&gt;2019 lawsuit&lt;/a&gt;, which accused it of unlawfully recording private conversations through Siri. The company denied any wrongdoing.&lt;div&gt;Tags: &lt;a href="https://www.macrumors.com/guide/apple-privacy/"&gt;Apple Privacy&lt;/a&gt;, &lt;a href="https://www.macrumors.com/guide/lawsuit/"&gt;Apple Lawsuits&lt;/a&gt;, &lt;a href="https://www.macrumors.com/guide/siri/"&gt;Siri&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"&gt;Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/second-payouts-begin-from-apples-95-million-siri-privacy-settlement.2497775/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
-    <source>
-      <title>MacRumors: Mac News and Rumors - All Stories</title>
-      <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
-      <link rel="alternate" href="https://www.macrumors.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:200784a9-9cf0-5fb1-9539-affa287f669c</id>
-    <title>Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound</title>
-    <updated>2026-12-31T14:04:04.000Z</updated>
-    <author>
-      <name>Hartley Charlton</name>
-    </author>
-    <published>2026-12-31T14:04:04.000Z</published>
-    <link rel="alternate" href="https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo/"/>
-    <category term="Apple"/>
-    <content type="html">An update to the menu bar app &lt;a href="https://tutti.barrybarrywu.com/"&gt;Tutti&lt;/a&gt; lets you use an original &lt;a href="https://www.macrumors.com/roundup/homepod/"&gt;HomePod&lt;/a&gt; mini and a &lt;a href="https://www.macrumors.com/roundup/homepod-mini/"&gt;HomePod mini 2&lt;/a&gt; as a stereo pair for your Mac.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-&lt;img src="https://feeds.llun.dev/media/3715dd5ff8a5360bccefeb601242ee4a5dd01ec8336e02d15f08f7f81917f27e.jpg" alt="" width="1600" height="900" /&gt;&#xD;&lt;br /&gt;
-&lt;a href="https://www.macrumors.com/guide/apple-music/"&gt;Apple Music&lt;/a&gt; on the Mac already lets you play the same song on multiple &lt;a href="https://www.macrumors.com/guide/airplay/"&gt;AirPlay&lt;/a&gt; speakers at once. To create a stereo pair in the Home app, however, Apple requires two HomePods of the &lt;a href="https://support.apple.com/guide/homepod/set-up-a-homepod-stereo-pair-apd1ed62a52a/homepod"&gt;same model&lt;/a&gt;. That rules out pairing different generations of the &lt;a href="https://www.macrumors.com/guide/homepod-mini-vs-homepod-mini-2/"&gt;HomePod mini&lt;/a&gt; or the &lt;a href="https://www.macrumors.com/2023/01/18/new-homepod-cannot-stereo-old-homepod/"&gt;full-size HomePod&lt;/a&gt;.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-With &lt;a href="https://tutti.barrybarrywu.com/blog/homepod-sound-glow-airplay-stereo-mac/"&gt;Tutti 2.5&lt;/a&gt; you can send the left channel to one ‌AirPlay‌ 2 speaker and the right channel to another, even if they are from different brands. Tutti's developer says you can also pair a ‌HomePod‌ with a wired speaker connected to your Mac.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-Select both speakers in Tutti's menu bar panel, click the stereo icon, and use the "L" and "R" buttons to assign the channels. You can save the arrangement as a preset. Since Tutti splits the audio on the Mac, two HomePods paired this way still appear separately in the Home app.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-The update also adds support for &lt;a href="https://www.macrumors.com/2026/10/19/homepod-27-2-sound-glow/"&gt;Sound Glow&lt;/a&gt;, which Apple introduced with &lt;a href="https://www.macrumors.com/2026/10/26/apple-homepod-software-27-2/"&gt;HomePod Software 27.2&lt;/a&gt;. With the feature enabled in the Home app, Tutti can match the lighting on top of a compatible ‌HomePod‌ to album artwork from ‌Apple Music‌ or Spotify. You can also choose up to three colors of your own.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-With &lt;a href="https://tutti.barrybarrywu.com/changelog/"&gt;Tutti 2.5.1&lt;/a&gt;, ‌AirPlay‌ speakers can now enter standby after one, three, or five minutes of silence and wake automatically when playback resumes.&#xD;&lt;br /&gt;
-&#xD;&lt;br /&gt;
-Tutti's ‌AirPlay‌ features require macOS Sonoma 14.4 or later. Sound Glow is free, while stereo pairing requires &lt;a href="https://tutti.barrybarrywu.com/pricing/"&gt;Tutti Pro&lt;/a&gt;, a one-time purchase of $19.99 for one Mac. A seven-day free trial is available.&lt;div&gt;Related Roundups: &lt;a href="https://www.macrumors.com/roundup/homepod/"&gt;HomePod&lt;/a&gt;, &lt;a href="https://www.macrumors.com/roundup/homepod-mini/"&gt;HomePod mini 2&lt;/a&gt;&lt;/div&gt;&lt;div&gt;Tag: &lt;a href="https://www.macrumors.com/guide/airplay/"&gt;AirPlay&lt;/a&gt;&lt;/div&gt;&lt;div&gt;Buyer's Guide: &lt;a href="https://buyersguide.macrumors.com/#HomePod"&gt;HomePod (Caution)&lt;/a&gt;, &lt;a href="https://buyersguide.macrumors.com/#Homepod-Mini"&gt;HomePod Mini (Buy Now)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;Related Forum: &lt;a href="https://forums.macrumors.com/forums/homepod-homeview-carplay-%E2%80%93-home-auto-tech.193"&gt;HomePod, HomeView, CarPlay – Home &amp;amp; Auto Tech&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;This article, "&lt;a href="https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo/"&gt;Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound&lt;/a&gt;" first appeared on &lt;a href="https://www.macrumors.com/"&gt;MacRumors.com&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href="https://forums.macrumors.com/threads/mac-app-lets-you-pair-different-airplay-speakers-for-stereo-sound.2497772/"&gt;Discuss this article&lt;/a&gt; in our forums&lt;br /&gt;&lt;br /&gt;</content>
     <source>
       <title>MacRumors: Mac News and Rumors - All Stories</title>
       <link rel="self" href="http://feeds.macrumors.com/MacRumors-All"/>
